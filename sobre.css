@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Lilita+One&display=swap');
+
+*{
+    margin: 0.5;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #F4F0EA;
+    color: #798252;
+    font-family: "Cabin", sans-serif;
+    font-weight: 400;
+}
+
+h1 {
+    color: #331F19;
+    font-size: 2rem;
+    text-align: center;
+    background-color: #CCD595;
+    border-radius: 10px;
+    padding: 0.5rem;
+}
+
+h2{
+    padding: 0.5rem;
+    text-align: center;
+}
+
+h4 {
+    padding: 1rem;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+img {
+    width: 20rem;
+    border-radius: 20px;
+    display: block;
+    margin: 15px auto;
+}
+
+.texto1 {
+    padding: 1rem;
+    font-size: 20px;
+    font-weight: 400;
+}
